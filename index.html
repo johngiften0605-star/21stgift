@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 21st Birthday MONICAA ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#fff8f5;
+ color:#432b35;
+ font-family:'DM Sans',sans-serif;
+}
+.page{
+ min-height:100vh;
+ display:none;
+ align-items:center;
+ justify-content:center;
+ padding:30px 20px;
+ text-align:center;
+ background:linear-gradient(145deg,#fff8f5,#fbe3e7,#f8eee5);
+}
+.page.active{display:flex}
+.wrap{max-width:700px;width:100%}
+.eyebrow{
+ letter-spacing:4px;
+ font-size:11px;
+ color:#7b304b;
+ font-weight:bold;
+}
+h1,h2{
+ font-family:'Playfair Display',serif;
+ color:#7b304b;
+}
+h1{font-size:clamp(42px,9vw,72px)}
+h2{font-size:clamp(30px,7vw,46px)}
+p{
+ font-size:16px;
+ line-height:1.9;
+ color:#70515c;
+}
+.heart{
+ font-size:55px;
+ animation:pulse 1.5s infinite;
+}
+@keyframes pulse{
+ 50%{transform:scale(1.2)}
+}
+.card{
+ background:#ffffffd9;
+ border:1px solid #f0d9dd;
+ border-radius:25px;
+ padding:28px;
+ box-shadow:0 15px 40px #7b304b15;
+ text-align:left;
+}
+.btn{
+ border:none;
+ background:#7b304b;
+ color:white;
+ padding:14px 24px;
+ border-radius:30px;
+ font-weight:bold;
+ cursor:pointer;
+ margin:8px;
+}
+.alt{
+ background:white;
+ color:#7b304b;
+ border:1px solid #e8c6ce;
+}
+.memory-grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+ margin:20px 0;
+}
+.memory{
+ background:white;
+ padding:20px 10px;
+ border-radius:18px;
+ border:1px solid #efd8dd;
+}
+.memory b{
+ display:block;
+ font-size:28px;
+ margin-bottom:8px;
+}
+.signature{
+ font:italic 25px 'Playfair Display',serif;
+ color:#7b304b;
+ text-align:right;
+ margin-top:20px;
+}
+footer{
+ font-size:11px;
+ color:#a77e89;
+ margin-top:25px;
+ letter-spacing:2px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<section class="page active" id="p1">
+<div class="wrap">
+<div class="eyebrow">A LITTLE SOMETHING MADE WITH LOVE</div>
+<div class="heart">❤️</div>
+<h1>Happy 21st<br>Birthday, MONICAA!</h1>
+<p>
+20 gifts… and this is your 21st.<br>
+A small website, with a whole lot of love.
+</p>
+<button class="btn" onclick="go(2)">Open Your Surprise ✨</button>
+<footer>MADE JUST FOR YOU · 21.12.2026</footer>
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="p2">
+<div class="wrap">
+<div class="eyebrow">PAGE 02 · FROM MY HEART</div>
+<h2>First of all…</h2>
+<div class="card">
+<p>Happy Birthday MONICAA! ❤️</p>
+<p>
+Un birthday ah special ah make pannanum nu nenachen.
+Unakku naan kudutha 20 gifts kooda,
+indha 21st gift konjam different ah irukanum
+nu indha website create panniruken.
+</p>
+<p>
+Idhu just oru website illa…
+namma memories, en feelings,
+un mela irukura love ellam serndha
+oru chinna surprise.
+</p>
+</div>
+<button class="btn alt" onclick="go(1)">← Back</button>
+<button class="btn" onclick="go(3)">Next ❤️</button>
+</div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="p3">
+<div class="wrap">
+<div class="eyebrow">PAGE 03 · A LITTLE APOLOGY</div>
+<h2>I'm Sorry, My Love.</h2>
+<div class="card">
+<p>
+Namma rendu perum neraiya sanda potrukom.
+Sila neram kovathula pesirupom,
+sila neram oruthar oruthara hurt pannirupom.
+</p>
+<p>
+Ellathukum manasara sorry.
+Ennaala unakku kashtam irundha,
+genuinely sorry di.
+Naan perfect illa…
+aana unna purinjuka,
+better ah nadanthuka try pannite irupen.
+</p>
+<p>
+Namma sanda vida,
+namma relationship um namma happiness um
+enakku romba mukkiyam. ❤️
+</p>
+</div>
+<button class="btn alt" onclick="go(2)">← Back</button>
+<button class="btn" onclick="go(4)">Next ✨</button>
+</div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="p4">
+<div class="wrap">
+<div class="eyebrow">PAGE 04 · OUR LITTLE WORLD</div>
+<h2>So Many Memories…</h2>
+<p>
+Namma onna suthina places,
+pesina conversations, siricha moments…
+ellame enakku special.
+</p>
+<div class="memory-grid">
+<div class="memory"><b>🚗</b>Namma Trips</div>
+<div class="memory"><b>😂</b>Endless Laughs</div>
+<div class="memory"><b>📸</b>Our Memories</div>
+<div class="memory"><b>🤍</b>Little Moments</div>
+</div>
+<p>
+Innum neraiya places poganum,
+neraiya photos edukanum,
+neraiya memories create pannanum.
+This is only the beginning.
+</p>
+<button class="btn alt" onclick="go(3)">← Back</button>
+<button class="btn" onclick="go(5)">Next ❤️</button>
+</div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="p5">
+<div class="wrap">
+<div class="eyebrow">PAGE 05 · A PROMISE</div>
+<h2>Whatever The Future Holds…</h2>
+<div class="card">
+<p>
+Evalo naal onna irupom nu enakku theriyala.
+Future epdi irukum nu namakku yaarukkum theriyadhu.
+</p>
+<p>
+Aana irukura varaikkum,
+unna nalla pathupen.
+Unna respect panni,
+un feelings ah purinjuka try panni,
+unakku support ah irukanum nu aasai padren.
+</p>
+<p>
+Happy ah irundhalum,
+tough days vandhalum,
+un kooda honest ah irukanum.
+Namma rendu perum serndhu
+innum better ah grow aaganum. ❤️
+</p>
+</div>
+<button class="btn alt" onclick="go(4)">← Back</button>
+<button class="btn" onclick="go(6)">Final Wish 💌</button>
+</div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page" id="p6">
+<div class="wrap">
+<div class="eyebrow">PAGE 06 · YOUR SPECIAL DAY</div>
+<h2>To My Favourite Person, MONICAA</h2>
+<div class="card">
+<p>Happy 21st Birthday, my love! 🎂❤️</p>
+<p>
+Un life la intha year neraiya happiness,
+success, peace, good health ellam kidaikanum.
+Nee aasai padradhu ellame one by one
+achieve pannanum.
+Eppovum un face la indha smile irukanum.
+</p>
+<p>
+Namma life la evlo ups and downs vandhalum,
+namma share panna nalla memories ah
+marakka koodadhu.
+Thank you for being a beautiful part of my life.
+</p>
+<p>
+Unakku innaiku mattum illa,
+every day um special ah irukanum.
+</p>
+<p><b>HAPPY 21ST BIRTHDAY, MONICAA! 🥹❤️</b></p>
+<div class="signature">
+With all my love,<br>
+Your Person ❤️
+</div>
+</div>
+<button class="btn alt" onclick="go(5)">← Back</button>
+<button class="btn" onclick="go(7)">One Last Surprise 🎁</button>
+</div>
+</section>
+
+<!-- PAGE 7 -->
+<section class="page" id="p7">
+<div class="wrap">
+<div class="eyebrow">THE 21ST GIFT</div>
+<div class="heart">💗</div>
+<h1>You're My<br>Favourite Memory.</h1>
+<p>
+Innum neraiya birthdays, trips, smiles,
+memories…
+</p>
+<p>Let's make them beautiful together.</p>
+<h2>Happy Birthday, MONICAA! 🎂</h2>
+<button class="btn" onclick="go(1)">Read Again ↻</button>
+<footer>21 GIFTS · ONE HEART · ENDLESS MEMORIES</footer>
+</div>
+</section>
+
+<script>
+function go(n){
+ document.querySelectorAll('.page').forEach(p=>{
+  p.classList.remove('active');
+ });
+ document.getElementById('p'+n).classList.add('active');
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
